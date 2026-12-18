@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "vendor": "AnaYurt",
+  "source": "Ana-Yurt / Qırım.Online Crimean Tatar corpus (Qalem keyboard project)",
+  "date_collected": "2026-12-07",
+  "contact": "support@ay.mw",
+  "license": "MIT",
+  "scripts": ["Latn", "Cyrl"],
+  "primary_script": "Latn",
+  "corpus_tokens": {"cyrillic_letters": 13156230, "latin_letters": 12101448},
+  "description": "Crimean Tatar (crh). Character frequencies are computed from a word-frequency corpus of the Ana-Yurt / Qırım.Online Crimean Tatar language project (13.2M Cyrillic letter tokens, 12.1M Latin letter tokens), treating the Cyrillic digraphs гъ/къ/нъ/дж as single units. Crimean Tatar's primary modern script is Latin; Cyrillic frequencies are provided for this project's Cyrillic long-press pipeline, and Latin frequencies and layout are included alongside. Keyboard layouts match the shipping Qalem keyboard (App Store / Google Play): dedicated гъ/къ/нъ/дж digraph keys on Cyrillic, an 11/11/9 Latin layout with every Crimean Tatar letter on the face."
+}

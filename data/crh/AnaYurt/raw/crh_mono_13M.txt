@@ -1,0 +1,17 @@
+Crimean Tatar (crh) monolingual corpus — source pointer
+========================================================
+
+Character frequencies in ../frequencies/ are computed from the word-frequency
+tables of the Ana-Yurt / Qırım.Online Crimean Tatar language project (the corpus
+behind the Qalem keyboard's on-device dictionary):
+
+  - Cyrillic: 13,156,230 letter tokens (digraphs гъ/къ/нъ/дж counted as units)
+  - Latin:    12,101,448 letter tokens
+
+The corpus is drawn from Crimean Tatar literary and conversational text in both
+scripts. A continuous, openly redistributable monocorpus is being prepared for
+Hugging Face; in the meantime, the per-character statistics in ../frequencies/
+fully determine the letter distribution used for long-press ordering.
+
+Related open dataset (parallel corpus, community-maintained):
+  https://huggingface.co/datasets/QIRIM/crh-parallel-corpora
